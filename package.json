@@ -1,0 +1,19 @@
+{
+  "name": "whatpegel",
+  "private": true,
+  "packageManager": "pnpm@10.30.2",
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "nuxt": "^3.17.2"
+  },
+  "devDependencies": {
+    "sass": "^1.89.2",
+    "typescript": "^5.8.3"
+  }
+}
